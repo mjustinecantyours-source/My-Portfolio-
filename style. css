@@ -1,0 +1,95 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5f3;
+    color: #3b171b;
+    text-align: center;
+}
+
+/* Navigation */
+nav {
+    background-color: #5b1722;
+    padding: 20px;
+}
+
+nav h2 {
+    color: #f8dada;
+    margin-bottom: 15px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 8px 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Home */
+#home {
+    background-color: #f2d5d5;
+    padding: 50px 20px;
+}
+
+#home img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #5b1722;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #9b3d4b;
+    margin: 15px 0;
+}
+
+p {
+    line-height: 1.7;
+}
+
+/* About Me */
+#about {
+    background-color: #fff5f3;
+    padding: 40px 20px;
+}
+
+#about h1 {
+    margin-bottom: 20px;
+}
+
+/* Contact */
+#contact {
+    background-color: #f2d5d5;
+    padding: 40px 20px;
+}
+
+#contact h1 {
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #5b1722;
+    color: white;
+    padding: 20px;
+}
+
